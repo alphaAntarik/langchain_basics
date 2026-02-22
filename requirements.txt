@@ -1,0 +1,53 @@
+# Core app
+flask
+flask_cors
+streamlit
+
+# LangChain & LLM tooling
+langchain
+langchain_community
+langchain_ollama
+langchain_huggingface
+langchain-text-splitters
+langchain_chroma
+langchain_chroma==0.1.0  # optional — adjust/remove if you manage chroma separately
+
+# OpenAI + tokens
+openai
+tiktoken
+
+# Embeddings / HF
+transformers==4.40.0
+sentence-transformers==2.2.2
+sentencepiece
+
+# Vector DBs / FAISS / Chroma
+chromadb
+# NOTE: prefer conda install for faiss on macOS; keep this entry for Linux/CI
+faiss-cpu
+
+# PDF / parsing / OCR
+pypdf
+pdf2image
+pillow
+pytesseract
+bs4
+requests
+
+# Storage / DB
+pymongo
+python-dotenv
+
+# Data stack (pinned)
+pandas==2.1.4
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.3.2
+matplotlib==3.8.2
+
+# Validation / io
+pandera[io]==0.17.1
+
+# Optional/alternative Keras if you use TF Keras directly:
+# If you need Keras separate:
+# keras
